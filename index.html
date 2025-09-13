@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Property</title>
+        <!-- Bootstrap -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet" />
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="CSS/style.css" />
+    </head>
+
+    <body>
+
+        <button id="btn" class="btn"><i class="fa-solid fa-arrow-up"></i></button>
+        
+
+        <!-- Hero -->
+        <section class="hero d-flex align-items-center text-center text-white">
+
+            <nav
+                class="navbar navbar-expand-lg navbar-light bg-white shadow-sm rounded w-75 mt-4 m-auto">
+                <div class="container">
+                    <a class="navbar-brand fw-bold text-purple fs-3"
+                        href="#">Property</a>
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto align-items-lg-center">
+                            <li class="nav-item"><a class="nav-link active"
+                                    href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#">About</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#"
+                                    id="navbarDropdown" role="button"
+                                    data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Properties
+                                </a>
+                                <ul class="dropdown-menu"
+                                    aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#">For
+                                            Sale</a></li>
+                                    <li><a class="dropdown-item" href="#">For
+                                            Rent</a></li>
+                                    <li><a class="dropdown-item" href="#">Luxury
+                                            Homes</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="#">Commercial</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                            <button id="btn1" class="btn">dark</button>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container">
+                <h1 class="fw-bold display-5">Easiest way to find your dream
+                    home</h1>
+                <p class="mb-4">
+                    We help you find a new home by offering a smart real estate
+                    experience
+                </p>
+                <form class="row g-2 justify-content-center">
+                    <div class="col-md-6 col-10">
+                        <input type="text" class="input form-control"
+                            placeholder="Search by location" />
+                    </div>
+                    <div class="col-md-2 col-10">
+                        <button
+                            class="search-btn btn btn-success">Search</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Popular Properties -->
+
+        <section class="popular py-5">
+            <div class="container">
+                <div
+                    class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+                    <h2 class="fw-bold">Popular Properties</h2>
+                    <a href="#" class="btn btn-purple">View All Properties</a>
+                </div>
+
+                <div id="propertyCarousel" class="carousel slide"
+                    data-bs-ride="carousel">
+                    <div class="carousel-inner">
+
+                        <!-- Slide 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-4">
+                                <div class="col-md-4">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_2.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-primary fw-bold">$3,500,000</h5>
+                                            <p>5232 California Fake,Ave.21BC
+                                            </p>
+                                            <h4 class="mb-2">California,
+                                                USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>2 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>2 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn btn-success">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4 d-none d-md-block">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_3.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-primary fw-bold">$2,800,000</h5>
+                                            <p>1234 New York Fake St, 56AB</p>
+                                            <h4 class="mb-2">New York, USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>3 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>2 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4 d-none d-md-block">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_4.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-primary fw-bold">$4,200,000</h5>
+                                            <p>9876 Miami Fake Rd, 98XY</p>
+                                            <h4 class="mb-2">Miami, USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>4 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>3 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item ">
+                            <div class="row g-4">
+                                <div class="col-md-4 d-none d-md-block">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_2.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-primary fw-bold">$3,500,000</h5>
+                                            <p>5232 California Fake,Ave.21BC
+                                            </p>
+                                            <h4 class="mb-2">California,
+                                                USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>2 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>2 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4 d-none d-md-block">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_3.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-primary fw-bold">$2,800,000</h5>
+                                            <p>1234 New York Fake St, 56AB</p>
+                                            <h4 class="mb-2">New York, USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>3 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>2 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4 ">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_4.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-primary fw-bold">$4,200,000</h5>
+                                            <p>9876 Miami Fake Rd, 98XY</p>
+                                            <h4 class="mb-2">Miami, USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>4 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>3 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item ">
+                            <div class="row g-4">
+                                <div class="col-md-4 d-none d-md-block">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_2.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-success fw-bold">$3,500,000</h5>
+                                            <p>5232 California Fake,Ave.21BC
+                                            </p>
+                                            <h4 class="mb-2">California,
+                                                USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>2 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>2 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_3.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-success fw-bold">$2,800,000</h5>
+                                            <p>1234 New York Fake St, 56AB</p>
+                                            <h4 class="mb-2">New York, USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>3 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>2 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-4 d-none d-md-block">
+                                    <div class="card shadow-sm border-0">
+                                        <img src="img/img_4.jpg"
+                                            class="card-img-top"
+                                            alt="Property" />
+                                        <div class="card-body">
+                                            <h5
+                                                class="text-success fw-bold">$4,200,000</h5>
+                                            <p>9876 Miami Fake Rd, 98XY</p>
+                                            <h4 class="mb-2">Miami, USA</h4>
+                                            <div class="icons mb-3">
+                                                <i class="fa-solid fa-bed"></i>
+                                                <span>4 beds</span>
+                                                <i
+                                                    class="fa-solid fa-bath ms-3"></i>
+                                                <span>3 baths</span>
+                                            </div>
+                                            <a href="#"
+                                                class="btn ">View
+                                                Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls btns-->
+            <div class="container">
+                <div class="row">
+
+                    <div class="d-flex justify-content-between mt-4">
+                        <button class="btn left me-2" type="button"
+                            data-bs-target="#propertyCarousel"
+                            data-bs-slide="prev">
+                            <i class="fa-solid fa-arrow-left"></i> Prev
+                        </button>
+                        <button class="btn right" type="button"
+                            data-bs-target="#propertyCarousel"
+                            data-bs-slide="next">
+                            Next <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container my-5">
+
+            <!-- Section 1: Features -->
+            <div class=" feature row text-center mb-5">
+
+                <div class="col-md-3 mb-3">
+                    <div class="feature-box">
+                        <i class="fas fa-home"></i>
+                        <h5>Find Real Estate</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit.</p>
+                        <h6>Learn More</h6>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="feature-box">
+                        <i class="fas fa-user-tie"></i>
+                        <h5>Top Rated Agents</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit.</p>
+                        <h6>Learn More</h6>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="feature-box">
+                        <i class="fas fa-building"></i>
+                        <h5>Legit Properties</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit.</p>
+                        <h6>Learn More</h6>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <div class="feature-box">
+                        <i class="fas fa-user-tie"></i>
+                        <h5>Top Rated Agents</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                            elit.</p>
+                        <h6>Learn More</h6>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 2: Testimonials Carousel -->
+            <div id="testimonialCarousel" class="carousel slide"
+                data-bs-ride="carousel">
+
+                <div class="container">
+                    <div class="row">
+                        <!-- Carousel controls -->
+                        <div class="d-flex justify-content-between mt-4">
+                            <h3 class="text-center mb-4">Customer Says</h3>
+                            <div>
+                                <button class="btn left me-2" type="button"
+                                    data-bs-target="#testimonialCarousel"
+                                    data-bs-slide="prev">
+                                    <i class="fa-solid fa-arrow-left"></i> Prev
+                                </button>
+                                <button class="btn right" type="button"
+                                    data-bs-target="#testimonialCarousel"
+                                    data-bs-slide="next">
+                                    Next <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-md-4">
+                                <div class="testimonial">
+                                    <img src="img/person_1-min.jpg"
+                                        alt="Customer">
+                                    <div>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+
+                                    </div>
+                                    <h6>Conceicao Velister</h6>
+
+                                    <p>Lorem ipsum dolor sit amet consectetur
+                                        adipisicing elit. Non cum voluptates
+                                        sapiente assumenda adipisci illo aut,
+                                        distinctio earum ?</p>
+                                    <span
+                                        class="text-muted">Designer,Co-founder</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="testimonial">
+                                    <img src="img/person_3-min.jpg"
+                                        alt="Customer">
+                                    <div>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+
+                                    </div>
+                                    <h6>Diane Smith</h6>
+                                    <p>Lorem ipsum dolor sit amet consectetur
+                                        adipisicing elit. Non cum voluptates
+                                        sapiente assumenda adipisci illo aut,
+                                        distinctio earum ?</p>
+                                    <span
+                                        class="text-muted">Designer,Co-founder</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="testimonial">
+                                    <img src="img/person_4-min.jpg"
+                                        alt="Customer">
+                                    <div>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+
+                                    </div>
+                                    <h6>James Smith</h6>
+                                    <p>Lorem ipsum dolor sit amet consectetur
+                                        adipisicing elit. Non cum voluptates
+                                        sapiente assumenda adipisci illo aut,
+                                        distinctio earum ?</p>
+                                    <span
+                                        class="text-muted">Designer,Co-founder</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row justify-content-md-start">
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="testimonial">
+                                    <img src="img/person_1-min.jpg"
+                                        alt="Customer">
+                                    <div>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+
+                                    </div>
+                                    <h6>Customer 4</h6>
+                                    <p>Lorem ipsum dolor sit amet consectetur
+                                        adipisicing elit. Non cum voluptates
+                                        sapiente assumenda adipisci illo aut,
+                                        distinctio earum ?</p>
+                                    <span
+                                        class="text-muted">Designer,Co-founder</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="testimonial">
+                                    <img src="img/person_3-min.jpg"
+                                        alt="Customer">
+                                    <div>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+
+                                    </div>
+
+                                    <h6>Customer 5</h6>
+                                    <p>Lorem ipsum dolor sit amet consectetur
+                                        adipisicing elit. Non cum voluptates
+                                        sapiente assumenda adipisci illo aut,
+                                        distinctio earum ?</p>
+                                    <span
+                                        class="text-muted">Designer,Co-founder</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4 d-none d-md-block">
+                                <div class="testimonial">
+                                    <img src="img/person_4-min.jpg"
+                                        alt="Customer">
+
+                                    <div>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+
+                                    </div>
+                                    <h6>Customer 6</h6>
+                                    <p>Lorem ipsum dolor sit amet consectetur
+                                        adipisicing elit. Non cum voluptates
+                                        sapiente assumenda adipisci illo aut,
+                                        distinctio earum ?</p>
+                                    <span
+                                        class="text-muted">Designer,Co-founder</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: Stats + Image -->
+        <div class="container">
+            <div class="Properties row align-items-center my-5">
+
+                
+                <div class="row justify-content-center">
+                    <div class="col-md-8 text-center m-5">
+                        <h3>Let’s find home that’s<br>perfect for you</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit.<br>
+                            Consequuntur voluptas obcaecati atque mollitia!
+                            Soluta,<br>
+                            reiciendis!
+                        </p>
+                    </div>
+                </div>
+
+                
+                <div class="col-md-6">
+                    <div class="stats-box">
+                        <div>
+                            <div class="d-flex align-items-center">
+                                <div class="prop-icon"><i
+                                        class="fas fa-home"></i></div>
+                                <div>
+                                    <h5>2M Properties</h5>
+                                    <p>Lorem ipsum dolor sit amet<br>consectetur
+                                        adipisicing elit.<br>Rem,
+                                        consequuntur?</p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center">
+                                <div class="prop-icon"><i class="fas fa-smile"></i></div>
+                                <div>
+                                    <h5>Top Rated</h5>
+                                    <p>Lorem ipsum dolor sit amet<br>consectetur
+                                        adipisicing elit.<br>Rem,
+                                        consequuntur?</p>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center">
+                                <div class="prop-icon"><i class="fas fa-handshake"></i></div>
+                                <div>
+                                    <h5>Legit Properties</h5>
+                                    <p>Lorem ipsum dolor sit amet<br>consectetur
+                                        adipisicing elit.<br>Rem,
+                                        consequuntur?</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 text-center">
+                    <img src="img/img_1.jpg" class="img-fluid rounded"
+                        alt="Property">
+                </div>
+
+                
+                <div class="row text-center mt-5 mb-5">
+                    <div class="col">
+                        <div class="stats-number">3,298</div>
+                        <small>All Properties</small>
+                    </div>
+                    <div class="col">
+                        <div class="stats-number">2,181</div>
+                        <small>Agents</small>
+                    </div>
+                    <div class="col">
+                        <div class="stats-number">9,316</div>
+                        <small>Happy Clients</small>
+                    </div>
+                    <div class="col">
+                        <div class="stats-number">7,191</div>
+                        <small>Deals Closed</small>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="Agent container mt-5 ">
+
+            <!-- Section: Our Agents -->
+            <div class="text-center mb-5">
+                <h3>Our Agents</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Minus<br> fugiat nemo odio. Dicta nihil numquam ex ad
+                    debitis. Vitae, soluta.</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="agent-card px-2">
+                        <img src="img/person_1-min.jpg" alt="Agent">
+                        <h5>James Doe</h5>
+                        <p>Real Estimate Agent</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Ab eveniet unde labore, doloremque exceptur
+                            numquam?</p>
+                        <div class="social-icons d-flex">
+                            <div class=' s-icon'><i
+                                    class="fab fa-facebook-f"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-twitter"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-linkedin-in"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-instagram"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="agent-card px-2">
+                        <img src="img/person_2-min.jpg" alt="Agent">
+                        <h5>Juan Smith</h5>
+                        <p>Real Estimate Agent</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Ab eveniet unde labore, doloremque excepturi
+                            numquam?</p>
+                        <div class="social-icons d-flex">
+                            <div class=' s-icon'><i
+                                    class="fab fa-facebook-f"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-twitter"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-linkedin-in"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-instagram"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="agent-card px-2">
+                        <img src="img/person_3-min.jpg" alt="Agent">
+                        <h5>Alicia Huston</h5>
+                        <p>Real Estimate Agent</p>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing
+                            elit. Ab eveniet unde labore, doloremque excepturi
+                            numquam?</p>
+                        <div class="social-icons d-flex">
+                            <div class=' s-icon'><i
+                                    class="fab fa-facebook-f"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-twitter"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-linkedin-in"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-instagram"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer mt-0 container px-5">
+            <div class>
+                <div class="row">
+                    <div class="col-md-3">
+                        <ul>
+                            <h6>Contact</h6>
+                            <li><a href="#">43 Raymouth Rd. Baltemoer, London
+                                    3910</a></li>
+                            <li><a href="#">+1(123)-456-7890</a></li>
+                            <li><a href="#">+1(123)-456-7890</a></li>
+                            <li><a href="#">info@domain.com</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <ul>
+                            <h5>Branches</h5>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="#">Projects</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <ul>
+                            <h5>Links</h5>
+                            <li><a href="#">Our Vision</a></li>
+                            <li><a href="#">Partners</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Support</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <h5>Follow Us</h6>
+                        <div class="social-icons d-flex mt-3">
+
+                            <div class=' s-icon'><i
+                                    class="fab fa-facebook-f"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-twitter"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-linkedin-in"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-instagram"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="text-center">
+                    <small>Copyright © 2025. All rights reserved | Designed with
+                        ♥ by <a href="#">Untree.co</a></small>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+         <script src="js/main.js"></script>
+        </body>
+</html>

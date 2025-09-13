@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact Section</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="stylesheet" href="CSS/contact.css">
+
+    </head>
+    <body>
+         
+        <button id="btn" class="btn"><i class="fa-solid fa-arrow-up"></i></button>
+        <section class="hero d-flex align-items-center text-center text-white">
+
+            <nav
+                class="navbar navbar-expand-lg navbar-light bg-white shadow-sm  w-75 mt-4 m-auto">
+                <div class="container">
+                    <a class="navbar-brand fw-bold text-success fs-3"
+                        href="#">Property</a>
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto align-items-lg-center">
+                            <li class="nav-item"><a class="nav-link "
+                                    href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#">About</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#"
+                                    id="navbarDropdown" role="button"
+                                    data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Properties
+                                </a>
+                                <ul class="dropdown-menu"
+                                    aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#">For
+                                            Sale</a></li>
+                                    <li><a class="dropdown-item" href="#">For
+                                            Rent</a></li>
+                                    <li><a class="dropdown-item" href="#">Luxury
+                                            Homes</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="#">Commercial</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link active"
+                                    href="contact.html">Contact</a></li>
+                            <button id="btn1" class="btn">dark</button>
+
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="container">
+                <h4 class="fw-bold display-5">Contact Us</h4>
+                <p class="mb-4">Home / <span
+                        class="text-secondary">Contact</span></p>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <div class="container my-5">
+            <div class="row">
+                
+                <div class="col-md-4 contact-info mb-4">
+                    <div class="d-flex mb-4">
+                        <div class="icon-box"><i
+                                class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <strong>Location:</strong>
+                            <p>43 Raymouth Rd. Baltomeer,<br> London 3910</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="icon-box"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <strong>Open Hours:</strong>
+                            <p>Sunday-Friday:<br> 11:00 AM - 23:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="icon-box"><i
+                                class="fas fa-envelope"></i></div>
+                        <div>
+                            <strong>Email:</strong>
+                            <p>info@untree.co</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex">
+                        <div class="icon-box"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <strong>Call:</strong>
+                            <p>+1 1234 55488 55</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Form -->
+                <div class="col-md-8">
+  <form action="https://formsubmit.co/rayanmohamed1150@gmail.com" method="POST" id="contact-form">
+    <div class="row mb-3">
+      <div class="col-md-6 mb-3">
+        <input type="text" class="form-control"
+          placeholder="Your Name" id="name">
+        <p class="d-none m-3 w-75 text-danger message"></p>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <input type="email" class="form-control"
+          placeholder="Your Email" id="email">
+        <p class="d-none m-3 w-75 text-danger message"></p>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <input type="text" class="form-control"
+        placeholder="Subject" id="subject">
+      <p class="d-none m-3 w-75 text-danger message"></p>
+    </div>
+
+    <div class="mb-3">
+      <textarea class="form-control" rows="5"
+        placeholder="Message" id="textarea"></textarea>
+      <p class="d-none m-3 w-75 text-danger message"></p>
+    </div>
+
+    <button type="submit" class="btn btn-send">Send Message</button>
+  </form>
+</div>
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer mt-0 px-5">
+            <div class>
+                <div class="row">
+                    <div class="col-md-3">
+                        <ul>
+                            <h5>Contact</h5>
+                            <li><a href="#">43 Raymouth Rd. Baltemoer, London
+                                    3910</a></li>
+                            <li><a href="#">+1(123)-456-7890</a></li>
+                            <li><a href="#">+1(123)-456-7890</a></li>
+                            <li><a href="#">info@domain.com</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <ul>
+                            <h5>Branches</h5>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="#">Projects</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <ul>
+                            <h5>Links</h5>
+                            <li><a href="#">Our Vision</a></li>
+                            <li><a href="#">Partners</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Support</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 text-center">
+                        <h5>Follow Us</h6>
+                        <div class="social-icons d-flex mt-3">
+
+                            <div class=' s-icon'><i
+                                    class="fab fa-facebook-f"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-twitter"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-linkedin-in"></i></div>
+                            <div class=' s-icon'><i
+                                    class="fab fa-instagram"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <div class="text-center">
+                    <small>Copyright © 2025. All rights reserved | Designed with
+                        ♥ by <a href="#">Untree.co</a></small>
+                </div>
+            </div>
+        </div>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+        <script src="js/contact.js"></script>
+        </body>
+</html>
